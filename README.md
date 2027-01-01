@@ -2,7 +2,7 @@
 
 Flutter app **OneRemote** (internal / working name: **Universal TV Remote** — use either label interchangeably in docs). Control smart TVs over Wi‑Fi from Android or iOS.
 
-**Version:** `1.5.2+24` (see `pubspec.yaml`)
+**Version:** `1.5.2+25` (see `pubspec.yaml`)
 
 ## Overview
 
@@ -115,7 +115,7 @@ GitHub Actions workflow [`.github/workflows/flutter_ci.yml`](.github/workflows/f
 2. `flutter analyze --fatal-infos` - static analysis / lints
 3. `flutter test` - unit and widget tests
 
-Reproduce locally:
+Use Flutter 3.44.0 (Dart 3.12.0) to reproduce the CI checks locally.
 
 ```bash
 flutter pub get

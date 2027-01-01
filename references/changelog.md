@@ -11,6 +11,14 @@ Keep entries short and append new updates at the top.
 > `pairing_page_coordinator.dart`, or `pairing_page_data.dart`, flag it to the user and update
 > that doc alongside the changelog entry.
 
+## 2026-12-20
+
+### Fixed
+- Google Play rejected the Data safety form because published Android builds transmitted **Installed apps** without declaring that type. App Dart/Kotlin code does not read the phone's installed-app list. The published LevelPlay stack (`unity_levelplay_mediation` 9.2.0 → Android `mediation-sdk` 9.4.0) called `PackageManager.getInstalledApplications()`. Upgraded to `unity_levelplay_mediation` **9.5.0** (Android SDK **9.8.0**). Rebuilt release DEX/AAB no longer contains `getInstalledApplications`. Data safety **Installed apps** stays undeclared. App version bumped to `1.5.2+25` (`pubspec.yaml`; README and marketing versionCode synced) for the next Play AAB.
+
+### Docs
+- Synced LevelPlay **9.5.0** in `references/third_party_licenses.md`, `references/implementation_tasks.md`, and `references/compliance-and-release-requirements.md`.
+
 ## 2026-09-12
 
 ### Fixed

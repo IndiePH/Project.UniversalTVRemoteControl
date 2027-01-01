@@ -27,9 +27,10 @@ These will cause **rejection or removal** from the App Store / Google Play if mi
 
 > Required for all users in EU and California. Both Apple and Google enforce this at review.
 
-> Note: Free-tier banners use Unity LevelPlay (`unity_levelplay_mediation`) via `lib/app/ads/`.
+> Note: Free-tier banners use Unity LevelPlay (`unity_levelplay_mediation` 9.5.0) via `lib/app/ads/`.
 > Interstitials are not wired. ATT is requested on iOS before `LevelPlay.init()`.
 > EU/CCPA consent is an open release blocker until a CMP is restored.
+> Play Data safety: do **not** declare **Installed apps**. LevelPlay 9.2.0 / Android SDK 9.4.0 called `PackageManager.getInstalledApplications()`; 9.5.0 / Android SDK 9.8.0 does not. Upload a new AAB (`1.5.2+25`) to published tracks so Play rescans a binary without that call.
 
 ---
 
