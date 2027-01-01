@@ -107,7 +107,7 @@ Download OneRemote and control your Smart TV from your phone.
 
 ## 🔹 Release details (AAB — Google Play)
 
-**Current release:** `1.5.2` · **versionCode:** `24` · **Track:** Closed testing → Production (promote same artifact when validated)
+**Current release:** `1.5.2` · **versionCode:** `25` · **Track:** Closed testing → Production (promote same artifact when validated)
 
 **Focus for this release:** Black splash on Android 12–13 (API 31–33). `enableEdgeToEdge()` was dismissing the system splash before Flutter’s first frame, leaving a black window. This build installs the SplashScreen API first and sets `Theme.SplashScreen` (icon + background) for API 31+. No Play Console Data safety form change (no new data collected or shared).
 

@@ -26,7 +26,7 @@ Verified against pinned versions in `pubspec.lock` / pub cache `LICENSE` files o
 | `crypto` | 3.0.7 | BSD-3-Clause | Samsung WSS TOFU fingerprints |
 | `flutter_svg` | 2.3.0 | MIT | Streaming shortcut SVG rendering |
 | `get_it` | 9.2.1 | MIT | DI |
-| `unity_levelplay_mediation` | 9.2.0 | Unity Advertising Terms of Service | Banner ads (LevelPlay) |
+| `unity_levelplay_mediation` | 9.5.0 | Unity Advertising Terms of Service | Banner ads (LevelPlay) |
 | `in_app_purchase` | 3.2.3 | BSD-3-Clause | Pro (remove ads) IAP |
 | `shared_preferences` | 2.5.5 | BSD-3-Clause | Persistence (devices, layout, TLS pins, …) |
 | `path_provider` | 2.1.5 | BSD-3-Clause | App documents paths |
