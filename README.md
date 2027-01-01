@@ -115,7 +115,7 @@ GitHub Actions workflow [`.github/workflows/flutter_ci.yml`](.github/workflows/f
 2. `flutter analyze --fatal-infos` - static analysis / lints
 3. `flutter test` - unit and widget tests
 
-Reproduce locally:
+Use Flutter 3.44.0 (Dart 3.12.0) to reproduce the CI checks locally.
 
 ```bash
 flutter pub get
